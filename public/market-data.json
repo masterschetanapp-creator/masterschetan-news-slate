@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T21:40:41.545Z",
+  "updatedAt": "2026-11-29T12:28:49.049Z",
   "ticker": [
     {
       "symbol": "SENSEX",
@@ -8,7 +8,7 @@
       "change": "-989.34",
       "pct": "-1.17%",
       "isUp": false,
-      "updatedAt": "2026-11-28T21:40:34.922Z"
+      "updatedAt": "2026-11-29T12:28:40.841Z"
     },
     {
       "symbol": "NIFTY 50",
@@ -17,7 +17,7 @@
       "change": "-277.30",
       "pct": "-1.07%",
       "isUp": false,
-      "updatedAt": "2026-11-28T21:40:35.315Z"
+      "updatedAt": "2026-11-29T12:28:41.260Z"
     },
     {
       "symbol": "BANK NIFTY",
@@ -26,7 +26,7 @@
       "change": "-494.40",
       "pct": "-0.78%",
       "isUp": false,
-      "updatedAt": "2026-11-28T21:40:35.768Z"
+      "updatedAt": "2026-11-29T12:28:41.820Z"
     },
     {
       "symbol": "GOLD (24K / 10g)",
@@ -35,16 +35,16 @@
       "change": "+103.90",
       "pct": "+2.91%",
       "isUp": true,
-      "updatedAt": "2026-11-28T21:40:37.635Z"
+      "updatedAt": "2026-11-29T12:28:43.699Z"
     },
     {
       "symbol": "USD / INR",
       "val": "₹93.00",
       "rawPrice": 92.9955,
-      "change": "0.000000",
+      "change": "0.0000",
       "pct": "+0.00%",
       "isUp": null,
-      "updatedAt": "2026-11-28T21:40:36.040Z"
+      "updatedAt": "2026-11-29T12:28:42.094Z"
     },
     {
       "symbol": "CRUDE BRENT",
@@ -53,7 +53,7 @@
       "change": "+0.20",
       "pct": "+0.22%",
       "isUp": true,
-      "updatedAt": "2026-11-28T21:40:37.695Z"
+      "updatedAt": "2026-11-29T12:28:43.749Z"
     }
   ],
   "sectors": [
@@ -160,7 +160,7 @@
     "fiiIsBuy": true,
     "diiNet": "-556.42",
     "diiIsBuy": false,
-    "updatedAt": "2026-11-28T21:40:41.545Z"
+    "updatedAt": "2026-11-29T12:28:49.049Z"
   },
   "fiiDiiTable": {
     "days": [
