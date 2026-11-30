@@ -1,68 +1,68 @@
 {
-  "updatedAt": "2026-11-29T21:40:43.790Z",
+  "updatedAt": "2026-11-30T14:19:27.146Z",
   "ticker": [
     {
       "symbol": "SENSEX",
-      "val": "83,339.26",
-      "rawPrice": 83339.26,
-      "change": "-989.34",
-      "pct": "-1.17%",
-      "isUp": false,
-      "updatedAt": "2026-11-29T21:40:37.595Z"
+      "val": "85,021.02",
+      "rawPrice": 85021.02,
+      "change": "+1,681.77",
+      "pct": "+2.02%",
+      "isUp": true,
+      "updatedAt": "2026-11-30T14:19:19.080Z"
     },
     {
       "symbol": "NIFTY 50",
-      "val": "25,607.20",
-      "rawPrice": 25607.2,
-      "change": "-277.30",
-      "pct": "-1.07%",
-      "isUp": false,
-      "updatedAt": "2026-11-29T21:40:38.060Z"
+      "val": "26,150.55",
+      "rawPrice": 26150.55,
+      "change": "+543.35",
+      "pct": "+2.12%",
+      "isUp": true,
+      "updatedAt": "2026-11-30T14:19:19.471Z"
     },
     {
       "symbol": "BANK NIFTY",
-      "val": "63,040.90",
-      "rawPrice": 63040.9,
-      "change": "-494.40",
-      "pct": "-0.78%",
-      "isUp": false,
-      "updatedAt": "2026-11-29T21:40:38.472Z"
+      "val": "64,787.15",
+      "rawPrice": 64787.15,
+      "change": "+1,746.25",
+      "pct": "+2.77%",
+      "isUp": true,
+      "updatedAt": "2026-11-30T14:19:19.794Z"
     },
     {
       "symbol": "GOLD (24K / 10g)",
-      "val": "₹1,26,300",
-      "rawPrice": 126300,
-      "change": "+0.00",
-      "pct": "+0.00%",
-      "isUp": true,
-      "updatedAt": "2026-11-29T21:40:40.214Z"
+      "val": "₹1,25,131",
+      "rawPrice": 125131,
+      "change": "-25.90",
+      "pct": "-0.71%",
+      "isUp": false,
+      "updatedAt": "2026-11-30T14:19:22.315Z"
     },
     {
       "symbol": "USD / INR",
-      "val": "₹93.00",
-      "rawPrice": 92.9955,
-      "change": "0.0000",
-      "pct": "+0.00%",
-      "isUp": null,
-      "updatedAt": "2026-11-29T21:40:38.724Z"
+      "val": "₹92.35",
+      "rawPrice": 92.3466,
+      "change": "-0.6488",
+      "pct": "-0.70%",
+      "isUp": false,
+      "updatedAt": "2026-11-30T14:19:20.617Z"
     },
     {
       "symbol": "CRUDE BRENT",
-      "val": "$90.84",
-      "rawPrice": 90.84,
-      "change": "+0.00",
-      "pct": "+0.00%",
-      "isUp": null,
-      "updatedAt": "2026-11-29T21:40:40.264Z"
+      "val": "$89.26",
+      "rawPrice": 89.26,
+      "change": "+1.21",
+      "pct": "+1.37%",
+      "isUp": true,
+      "updatedAt": "2026-11-30T14:19:22.422Z"
     }
   ],
   "sectors": [
     {
       "name": "NIFTY IT",
-      "val": "32,758.10",
-      "pct": "-1.88%",
-      "change": "-628.85",
-      "isUp": false,
+      "val": "33,443.70",
+      "pct": "+2.09%",
+      "change": "+685.60",
+      "isUp": true,
       "stocks": [
         "TCS",
         "Infosys",
@@ -71,10 +71,10 @@
     },
     {
       "name": "NIFTY BANK",
-      "val": "63,040.90",
-      "pct": "-0.78%",
-      "change": "-494.40",
-      "isUp": false,
+      "val": "64,787.15",
+      "pct": "+2.77%",
+      "change": "+1,746.25",
+      "isUp": true,
       "stocks": [
         "HDFC",
         "ICICI",
@@ -83,10 +83,10 @@
     },
     {
       "name": "NIFTY AUTO",
-      "val": "28,199.90",
-      "pct": "-1.48%",
-      "change": "-423.55",
-      "isUp": false,
+      "val": "28,741.00",
+      "pct": "+1.92%",
+      "change": "+541.10",
+      "isUp": true,
       "stocks": [
         "Tata Motors",
         "M&M",
@@ -95,10 +95,10 @@
     },
     {
       "name": "NIFTY PHARMA",
-      "val": "28,973.55",
-      "pct": "-0.40%",
-      "change": "-117.30",
-      "isUp": false,
+      "val": "29,713.90",
+      "pct": "+2.56%",
+      "change": "+740.35",
+      "isUp": true,
       "stocks": [
         "Sun Pharma",
         "Cipla",
@@ -107,10 +107,10 @@
     },
     {
       "name": "NIFTY FMCG",
-      "val": "49,212.45",
-      "pct": "-0.93%",
-      "change": "-461.10",
-      "isUp": false,
+      "val": "49,632.10",
+      "pct": "+0.85%",
+      "change": "+419.65",
+      "isUp": true,
       "stocks": [
         "ITC",
         "HUL",
@@ -119,9 +119,9 @@
     },
     {
       "name": "NIFTY METAL",
-      "val": "11,878.00",
-      "pct": "+1.40%",
-      "change": "+164.50",
+      "val": "11,990.35",
+      "pct": "+0.95%",
+      "change": "+112.35",
       "isUp": true,
       "stocks": [
         "Tata Steel",
@@ -131,10 +131,10 @@
     },
     {
       "name": "NIFTY REALTY",
-      "val": "958.95",
-      "pct": "-1.43%",
-      "change": "-13.90",
-      "isUp": false,
+      "val": "985.10",
+      "pct": "+2.73%",
+      "change": "+26.15",
+      "isUp": true,
       "stocks": [
         "DLF",
         "Godrej Prop",
@@ -143,9 +143,9 @@
     },
     {
       "name": "NIFTY ENERGY",
-      "val": "36,935.00",
-      "pct": "+0.15%",
-      "change": "+54.70",
+      "val": "37,515.05",
+      "pct": "+1.57%",
+      "change": "+580.05",
       "isUp": true,
       "stocks": [
         "Reliance",
@@ -155,15 +155,30 @@
     }
   ],
   "fiiDii": {
-    "sessionDate": "27 Nov 2026",
-    "fiiNet": "+1,634.33",
+    "sessionDate": "30 Nov 2026",
+    "fiiNet": "+6,305.37",
     "fiiIsBuy": true,
-    "diiNet": "-556.42",
+    "diiNet": "-2,305.55",
     "diiIsBuy": false,
-    "updatedAt": "2026-11-29T21:40:43.790Z"
+    "updatedAt": "2026-11-30T14:19:27.146Z"
   },
   "fiiDiiTable": {
     "days": [
+      {
+        "isoDate": "2026-11-30",
+        "monthKey": "2026-11",
+        "dateStr": "30 Nov 2026",
+        "rawDate": "30-Nov-2026",
+        "hasGross": true,
+        "fiiBuy": "75,861.33",
+        "fiiSell": "69,555.96",
+        "fiiNet": "+6,305.37",
+        "fiiIsBuy": true,
+        "diiBuy": "21,393.33",
+        "diiSell": "23,698.88",
+        "diiNet": "-2,305.55",
+        "diiIsBuy": false
+      },
       {
         "isoDate": "2026-11-27",
         "monthKey": "2026-11",
@@ -223,35 +238,35 @@
         "diiSell": "19,265.87",
         "diiNet": "-2,760.12",
         "diiIsBuy": false
-      },
-      {
-        "isoDate": "2026-11-20",
-        "monthKey": "2026-11",
-        "dateStr": "20 Nov 2026",
-        "rawDate": "20-Nov-2026",
-        "hasGross": false,
-        "fiiBuy": "—",
-        "fiiSell": "—",
-        "fiiNet": "+10,308.42",
-        "fiiIsBuy": true,
-        "diiBuy": "—",
-        "diiSell": "—",
-        "diiNet": "-4,859.80",
-        "diiIsBuy": false
       }
     ],
     "mtd": {
       "label": "Month till date (Nov 2026)",
       "fiiBuy": "—",
       "fiiSell": "—",
-      "fiiNet": "+1,29,578.87",
+      "fiiNet": "+1,35,884.24",
       "fiiIsBuy": true,
       "diiBuy": "—",
       "diiSell": "—",
-      "diiNet": "-55,454.13",
+      "diiNet": "-57,759.68",
       "diiIsBuy": false
     },
     "history": [
+      {
+        "isoDate": "2026-11-30",
+        "monthKey": "2026-11",
+        "dateStr": "30 Nov 2026",
+        "rawDate": "30-Nov-2026",
+        "hasGross": true,
+        "fiiBuy": "75,861.33",
+        "fiiSell": "69,555.96",
+        "fiiNet": "+6,305.37",
+        "fiiIsBuy": true,
+        "diiBuy": "21,393.33",
+        "diiSell": "23,698.88",
+        "diiNet": "-2,305.55",
+        "diiIsBuy": false
+      },
       {
         "isoDate": "2026-11-27",
         "monthKey": "2026-11",
