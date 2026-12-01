@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T14:19:27.146Z",
+  "updatedAt": "2026-12-01T01:49:12.574Z",
   "ticker": [
     {
       "symbol": "SENSEX",
@@ -8,7 +8,7 @@
       "change": "+1,681.77",
       "pct": "+2.02%",
       "isUp": true,
-      "updatedAt": "2026-11-30T14:19:19.080Z"
+      "updatedAt": "2026-12-01T01:49:04.496Z"
     },
     {
       "symbol": "NIFTY 50",
@@ -17,7 +17,7 @@
       "change": "+543.35",
       "pct": "+2.12%",
       "isUp": true,
-      "updatedAt": "2026-11-30T14:19:19.471Z"
+      "updatedAt": "2026-12-01T01:49:04.783Z"
     },
     {
       "symbol": "BANK NIFTY",
@@ -26,34 +26,34 @@
       "change": "+1,746.25",
       "pct": "+2.77%",
       "isUp": true,
-      "updatedAt": "2026-11-30T14:19:19.794Z"
+      "updatedAt": "2026-12-01T01:49:05.091Z"
     },
     {
       "symbol": "GOLD (24K / 10g)",
-      "val": "₹1,25,131",
-      "rawPrice": 125131,
-      "change": "-25.90",
-      "pct": "-0.71%",
+      "val": "₹1,25,130",
+      "rawPrice": 125130,
+      "change": "-33.30",
+      "pct": "-0.91%",
       "isUp": false,
-      "updatedAt": "2026-11-30T14:19:22.315Z"
+      "updatedAt": "2026-12-01T01:49:07.026Z"
     },
     {
       "symbol": "USD / INR",
-      "val": "₹92.35",
-      "rawPrice": 92.3466,
-      "change": "-0.6488",
-      "pct": "-0.70%",
+      "val": "₹92.25",
+      "rawPrice": 92.2458,
+      "change": "-0.0238",
+      "pct": "-0.03%",
       "isUp": false,
-      "updatedAt": "2026-11-30T14:19:20.617Z"
+      "updatedAt": "2026-12-01T01:49:05.375Z"
     },
     {
       "symbol": "CRUDE BRENT",
-      "val": "$89.26",
-      "rawPrice": 89.26,
-      "change": "+1.21",
-      "pct": "+1.37%",
+      "val": "$88.06",
+      "rawPrice": 88.06,
+      "change": "+0.10",
+      "pct": "+0.11%",
       "isUp": true,
-      "updatedAt": "2026-11-30T14:19:22.422Z"
+      "updatedAt": "2026-12-01T01:49:07.096Z"
     }
   ],
   "sectors": [
@@ -160,7 +160,7 @@
     "fiiIsBuy": true,
     "diiNet": "-2,305.55",
     "diiIsBuy": false,
-    "updatedAt": "2026-11-30T14:19:27.146Z"
+    "updatedAt": "2026-12-01T01:49:12.574Z"
   },
   "fiiDiiTable": {
     "days": [
