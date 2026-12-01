@@ -1,68 +1,68 @@
 {
-  "updatedAt": "2026-12-01T01:49:12.574Z",
+  "updatedAt": "2026-12-01T04:37:43.229Z",
   "ticker": [
     {
       "symbol": "SENSEX",
-      "val": "85,021.02",
-      "rawPrice": 85021.02,
-      "change": "+1,681.77",
-      "pct": "+2.02%",
-      "isUp": true,
-      "updatedAt": "2026-12-01T01:49:04.496Z"
+      "val": "84,551.72",
+      "rawPrice": 84551.72,
+      "change": "-469.30",
+      "pct": "-0.55%",
+      "isUp": false,
+      "updatedAt": "2026-12-01T04:37:34.783Z"
     },
     {
       "symbol": "NIFTY 50",
-      "val": "26,150.55",
-      "rawPrice": 26150.55,
-      "change": "+543.35",
-      "pct": "+2.12%",
-      "isUp": true,
-      "updatedAt": "2026-12-01T01:49:04.783Z"
+      "val": "25,956.20",
+      "rawPrice": 25956.2,
+      "change": "-194.35",
+      "pct": "-0.74%",
+      "isUp": false,
+      "updatedAt": "2026-12-01T04:37:35.024Z"
     },
     {
       "symbol": "BANK NIFTY",
-      "val": "64,787.15",
-      "rawPrice": 64787.15,
-      "change": "+1,746.25",
-      "pct": "+2.77%",
-      "isUp": true,
-      "updatedAt": "2026-12-01T01:49:05.091Z"
+      "val": "64,237.40",
+      "rawPrice": 64237.4,
+      "change": "-549.75",
+      "pct": "-0.85%",
+      "isUp": false,
+      "updatedAt": "2026-12-01T04:37:35.815Z"
     },
     {
       "symbol": "GOLD (24K / 10g)",
       "val": "₹1,25,130",
       "rawPrice": 125130,
-      "change": "-33.30",
-      "pct": "-0.91%",
+      "change": "-8.50",
+      "pct": "-0.23%",
       "isUp": false,
-      "updatedAt": "2026-12-01T01:49:07.026Z"
+      "updatedAt": "2026-12-01T04:37:37.639Z"
     },
     {
       "symbol": "USD / INR",
-      "val": "₹92.25",
-      "rawPrice": 92.2458,
-      "change": "-0.0238",
-      "pct": "-0.03%",
+      "val": "₹91.82",
+      "rawPrice": 91.8167,
+      "change": "-0.4528",
+      "pct": "-0.49%",
       "isUp": false,
-      "updatedAt": "2026-12-01T01:49:05.375Z"
+      "updatedAt": "2026-12-01T04:37:36.103Z"
     },
     {
       "symbol": "CRUDE BRENT",
-      "val": "$88.06",
-      "rawPrice": 88.06,
-      "change": "+0.10",
-      "pct": "+0.11%",
+      "val": "$89.16",
+      "rawPrice": 89.16,
+      "change": "+1.20",
+      "pct": "+1.36%",
       "isUp": true,
-      "updatedAt": "2026-12-01T01:49:07.096Z"
+      "updatedAt": "2026-12-01T04:37:37.684Z"
     }
   ],
   "sectors": [
     {
       "name": "NIFTY IT",
-      "val": "33,443.70",
-      "pct": "+2.09%",
-      "change": "+685.60",
-      "isUp": true,
+      "val": "32,949.90",
+      "pct": "-1.48%",
+      "change": "-493.80",
+      "isUp": false,
       "stocks": [
         "TCS",
         "Infosys",
@@ -71,10 +71,10 @@
     },
     {
       "name": "NIFTY BANK",
-      "val": "64,787.15",
-      "pct": "+2.77%",
-      "change": "+1,746.25",
-      "isUp": true,
+      "val": "64,237.40",
+      "pct": "-0.85%",
+      "change": "-549.75",
+      "isUp": false,
       "stocks": [
         "HDFC",
         "ICICI",
@@ -83,10 +83,10 @@
     },
     {
       "name": "NIFTY AUTO",
-      "val": "28,741.00",
-      "pct": "+1.92%",
-      "change": "+541.10",
-      "isUp": true,
+      "val": "28,658.70",
+      "pct": "-0.29%",
+      "change": "-82.30",
+      "isUp": false,
       "stocks": [
         "Tata Motors",
         "M&M",
@@ -95,10 +95,10 @@
     },
     {
       "name": "NIFTY PHARMA",
-      "val": "29,713.90",
-      "pct": "+2.56%",
-      "change": "+740.35",
-      "isUp": true,
+      "val": "29,590.55",
+      "pct": "-0.42%",
+      "change": "-123.35",
+      "isUp": false,
       "stocks": [
         "Sun Pharma",
         "Cipla",
@@ -107,10 +107,10 @@
     },
     {
       "name": "NIFTY FMCG",
-      "val": "49,632.10",
-      "pct": "+0.85%",
-      "change": "+419.65",
-      "isUp": true,
+      "val": "49,541.90",
+      "pct": "-0.18%",
+      "change": "-90.20",
+      "isUp": false,
       "stocks": [
         "ITC",
         "HUL",
@@ -119,10 +119,10 @@
     },
     {
       "name": "NIFTY METAL",
-      "val": "11,990.35",
-      "pct": "+0.95%",
-      "change": "+112.35",
-      "isUp": true,
+      "val": "11,962.40",
+      "pct": "-0.23%",
+      "change": "-27.95",
+      "isUp": false,
       "stocks": [
         "Tata Steel",
         "JSW",
@@ -131,10 +131,10 @@
     },
     {
       "name": "NIFTY REALTY",
-      "val": "985.10",
-      "pct": "+2.73%",
-      "change": "+26.15",
-      "isUp": true,
+      "val": "975.75",
+      "pct": "-0.95%",
+      "change": "-9.35",
+      "isUp": false,
       "stocks": [
         "DLF",
         "Godrej Prop",
@@ -143,10 +143,10 @@
     },
     {
       "name": "NIFTY ENERGY",
-      "val": "37,515.05",
-      "pct": "+1.57%",
-      "change": "+580.05",
-      "isUp": true,
+      "val": "37,390.15",
+      "pct": "-0.33%",
+      "change": "-124.90",
+      "isUp": false,
       "stocks": [
         "Reliance",
         "NTPC",
@@ -160,7 +160,7 @@
     "fiiIsBuy": true,
     "diiNet": "-2,305.55",
     "diiIsBuy": false,
-    "updatedAt": "2026-12-01T01:49:12.574Z"
+    "updatedAt": "2026-12-01T04:37:43.229Z"
   },
   "fiiDiiTable": {
     "days": [
