@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T12:24:57.583Z",
+  "updatedAt": "2026-12-03T03:01:11.846Z",
   "ticker": [
     {
       "symbol": "SENSEX",
@@ -8,7 +8,7 @@
       "change": "-852.39",
       "pct": "-1.01%",
       "isUp": false,
-      "updatedAt": "2026-12-02T12:24:50.670Z"
+      "updatedAt": "2026-12-03T03:01:04.399Z"
     },
     {
       "symbol": "NIFTY 50",
@@ -17,7 +17,7 @@
       "change": "-223.25",
       "pct": "-0.86%",
       "isUp": false,
-      "updatedAt": "2026-12-02T12:24:51.075Z"
+      "updatedAt": "2026-12-03T03:01:04.775Z"
     },
     {
       "symbol": "BANK NIFTY",
@@ -26,34 +26,34 @@
       "change": "-382.50",
       "pct": "-0.60%",
       "isUp": false,
-      "updatedAt": "2026-12-02T12:24:51.479Z"
+      "updatedAt": "2026-12-03T03:01:05.129Z"
     },
     {
       "symbol": "GOLD (24K / 10g)",
-      "val": "₹1,24,933",
-      "rawPrice": 124933,
-      "change": "+33.60",
-      "pct": "+0.93%",
+      "val": "₹1,24,930",
+      "rawPrice": 124930,
+      "change": "+17.10",
+      "pct": "+0.46%",
       "isUp": true,
-      "updatedAt": "2026-12-02T12:24:53.220Z"
+      "updatedAt": "2026-12-03T03:01:06.758Z"
     },
     {
       "symbol": "USD / INR",
-      "val": "₹92.94",
-      "rawPrice": 92.9416,
-      "change": "+0.4162",
-      "pct": "+0.45%",
-      "isUp": true,
-      "updatedAt": "2026-12-02T12:24:51.733Z"
+      "val": "₹92.97",
+      "rawPrice": 92.9697,
+      "change": "-0.0164",
+      "pct": "-0.02%",
+      "isUp": false,
+      "updatedAt": "2026-12-03T03:01:05.325Z"
     },
     {
       "symbol": "CRUDE BRENT",
-      "val": "$96.45",
-      "rawPrice": 96.45,
-      "change": "+1.66",
-      "pct": "+1.75%",
-      "isUp": true,
-      "updatedAt": "2026-12-02T12:24:53.260Z"
+      "val": "$92.36",
+      "rawPrice": 92.36,
+      "change": "-0.30",
+      "pct": "-0.32%",
+      "isUp": false,
+      "updatedAt": "2026-12-03T03:01:06.829Z"
     }
   ],
   "sectors": [
@@ -160,7 +160,7 @@
     "fiiIsBuy": true,
     "diiNet": "+2,268.03",
     "diiIsBuy": true,
-    "updatedAt": "2026-12-02T12:24:57.583Z"
+    "updatedAt": "2026-12-03T03:01:11.846Z"
   },
   "fiiDiiTable": {
     "days": [
