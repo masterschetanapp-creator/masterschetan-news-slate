@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T20:41:40.667Z",
+  "updatedAt": "2026-12-04T21:57:16.964Z",
   "ticker": [
     {
       "symbol": "SENSEX",
@@ -8,7 +8,7 @@
       "change": "+429.57",
       "pct": "+0.52%",
       "isUp": true,
-      "updatedAt": "2026-12-04T20:41:34.375Z"
+      "updatedAt": "2026-12-04T21:57:11.307Z"
     },
     {
       "symbol": "NIFTY 50",
@@ -17,7 +17,7 @@
       "change": "+50.40",
       "pct": "+0.20%",
       "isUp": true,
-      "updatedAt": "2026-12-04T20:41:34.829Z"
+      "updatedAt": "2026-12-04T21:57:11.607Z"
     },
     {
       "symbol": "BANK NIFTY",
@@ -26,34 +26,34 @@
       "change": "+843.05",
       "pct": "+1.33%",
       "isUp": true,
-      "updatedAt": "2026-12-04T20:41:35.211Z"
+      "updatedAt": "2026-12-04T21:57:12.037Z"
     },
     {
       "symbol": "GOLD (24K / 10g)",
       "val": "₹1,25,747",
       "rawPrice": 125747,
-      "change": "+33.80",
-      "pct": "+0.90%",
+      "change": "+46.00",
+      "pct": "+1.22%",
       "isUp": true,
-      "updatedAt": "2026-12-04T20:41:36.787Z"
+      "updatedAt": "2026-12-04T21:57:13.630Z"
     },
     {
       "symbol": "USD / INR",
-      "val": "₹92.98",
-      "rawPrice": 92.9841,
-      "change": "-1.7749",
-      "pct": "-1.87%",
+      "val": "₹93.03",
+      "rawPrice": 93.0282,
+      "change": "-1.7308",
+      "pct": "-1.83%",
       "isUp": false,
-      "updatedAt": "2026-12-04T20:41:35.401Z"
+      "updatedAt": "2026-12-04T21:57:12.264Z"
     },
     {
       "symbol": "CRUDE BRENT",
-      "val": "$91.47",
-      "rawPrice": 91.47,
-      "change": "-1.47",
-      "pct": "-1.58%",
+      "val": "$91.46",
+      "rawPrice": 91.46,
+      "change": "-1.48",
+      "pct": "-1.59%",
       "isUp": false,
-      "updatedAt": "2026-12-04T20:41:36.842Z"
+      "updatedAt": "2026-12-04T21:57:13.685Z"
     }
   ],
   "sectors": [
@@ -160,7 +160,7 @@
     "fiiIsBuy": false,
     "diiNet": "+743.19",
     "diiIsBuy": true,
-    "updatedAt": "2026-12-04T20:41:40.667Z"
+    "updatedAt": "2026-12-04T21:57:16.964Z"
   },
   "fiiDiiTable": {
     "days": [
