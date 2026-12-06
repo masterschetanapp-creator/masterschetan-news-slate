@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T12:31:08.464Z",
+  "updatedAt": "2026-12-06T20:22:00.958Z",
   "ticker": [
     {
       "symbol": "SENSEX",
@@ -8,7 +8,7 @@
       "change": "+429.57",
       "pct": "+0.52%",
       "isUp": true,
-      "updatedAt": "2026-12-06T12:31:00.907Z"
+      "updatedAt": "2026-12-06T20:21:54.285Z"
     },
     {
       "symbol": "NIFTY 50",
@@ -17,7 +17,7 @@
       "change": "+50.40",
       "pct": "+0.20%",
       "isUp": true,
-      "updatedAt": "2026-12-06T12:31:01.306Z"
+      "updatedAt": "2026-12-06T20:21:54.711Z"
     },
     {
       "symbol": "BANK NIFTY",
@@ -26,7 +26,7 @@
       "change": "+843.05",
       "pct": "+1.33%",
       "isUp": true,
-      "updatedAt": "2026-12-06T12:31:01.588Z"
+      "updatedAt": "2026-12-06T20:21:55.134Z"
     },
     {
       "symbol": "GOLD (24K / 10g)",
@@ -35,25 +35,25 @@
       "change": "+12.40",
       "pct": "+0.33%",
       "isUp": true,
-      "updatedAt": "2026-12-06T12:31:03.701Z"
+      "updatedAt": "2026-12-06T20:21:56.832Z"
     },
     {
       "symbol": "USD / INR",
       "val": "₹92.98",
       "rawPrice": 92.9805,
-      "change": "0.0000",
+      "change": "0.000000",
       "pct": "+0.00%",
       "isUp": null,
-      "updatedAt": "2026-12-06T12:31:01.874Z"
+      "updatedAt": "2026-12-06T20:21:55.447Z"
     },
     {
       "symbol": "CRUDE BRENT",
       "val": "$91.63",
       "rawPrice": 91.63,
-      "change": "-1.31",
-      "pct": "-1.41%",
-      "isUp": false,
-      "updatedAt": "2026-12-06T12:31:03.791Z"
+      "change": "+0.00",
+      "pct": "+0.00%",
+      "isUp": null,
+      "updatedAt": "2026-12-06T20:21:56.883Z"
     }
   ],
   "sectors": [
@@ -160,7 +160,7 @@
     "fiiIsBuy": false,
     "diiNet": "+743.19",
     "diiIsBuy": true,
-    "updatedAt": "2026-12-06T12:31:08.464Z"
+    "updatedAt": "2026-12-06T20:22:00.958Z"
   },
   "fiiDiiTable": {
     "days": [
@@ -827,15 +827,6 @@
   "calendar": [
     {
       "id": 1,
-      "title": "RBI Monetary Policy Committee (MPC) Review",
-      "date": "Dec 4 – Dec 6, 2026",
-      "category": "Central Bank",
-      "impact": "High Impact",
-      "desc": "Repo rate decision, stance, and domestic liquidity commentary from the RBI Governor.",
-      "tagColor": "bg-red-500/10 text-red-600 border-red-200"
-    },
-    {
-      "id": 2,
       "title": "US Federal Open Market Committee (FOMC) Policy",
       "date": "Dec 8 – Dec 9, 2026",
       "category": "Global Central Bank",
@@ -844,7 +835,7 @@
       "tagColor": "bg-blue-500/10 text-blue-600 border-blue-200"
     },
     {
-      "id": 3,
+      "id": 2,
       "title": "India Retail CPI Inflation & IIP Data (Dec)",
       "date": "Dec 12, 2026",
       "category": "Macro Economic",
@@ -853,13 +844,22 @@
       "tagColor": "bg-red-500/10 text-red-600 border-red-200"
     },
     {
-      "id": 4,
+      "id": 3,
       "title": "Q3 Advance Tax Payment Deadline",
       "date": "Dec 15, 2026",
       "category": "Tax & Wealth",
       "impact": "Medium Impact",
       "desc": "75% cumulative advance tax deadline for businesses, professionals, and capital gains.",
       "tagColor": "bg-amber-500/10 text-amber-600 border-amber-200"
+    },
+    {
+      "id": 4,
+      "title": "India Retail CPI Inflation & IIP Data (Jan)",
+      "date": "Jan 12, 2027",
+      "category": "Macro Economic",
+      "impact": "High Impact",
+      "desc": "Monthly consumer inflation and industrial output release guiding RBI rate expectations.",
+      "tagColor": "bg-red-500/10 text-red-600 border-red-200"
     }
   ]
 }
