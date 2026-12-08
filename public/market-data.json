@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T14:50:45.653Z",
+  "updatedAt": "2026-12-08T23:28:41.610Z",
   "ticker": [
     {
       "symbol": "SENSEX",
@@ -8,7 +8,7 @@
       "change": "-71.20",
       "pct": "-0.08%",
       "isUp": false,
-      "updatedAt": "2026-12-08T14:50:38.459Z"
+      "updatedAt": "2026-12-08T23:28:35.380Z"
     },
     {
       "symbol": "NIFTY 50",
@@ -17,7 +17,7 @@
       "change": "+14.15",
       "pct": "+0.05%",
       "isUp": true,
-      "updatedAt": "2026-12-08T14:50:38.847Z"
+      "updatedAt": "2026-12-08T23:28:35.654Z"
     },
     {
       "symbol": "BANK NIFTY",
@@ -26,34 +26,34 @@
       "change": "-109.95",
       "pct": "-0.17%",
       "isUp": false,
-      "updatedAt": "2026-12-08T14:50:39.323Z"
+      "updatedAt": "2026-12-08T23:28:36.203Z"
     },
     {
       "symbol": "GOLD (24K / 10g)",
-      "val": "₹1,28,966",
-      "rawPrice": 128966,
-      "change": "+25.70",
-      "pct": "+0.68%",
-      "isUp": true,
-      "updatedAt": "2026-12-08T14:50:41.142Z"
+      "val": "₹1,28,970",
+      "rawPrice": 128970,
+      "change": "-18.50",
+      "pct": "-0.49%",
+      "isUp": false,
+      "updatedAt": "2026-12-08T23:28:38.027Z"
     },
     {
       "symbol": "USD / INR",
-      "val": "₹92.61",
-      "rawPrice": 92.608,
-      "change": "-0.1195",
-      "pct": "-0.13%",
+      "val": "₹92.55",
+      "rawPrice": 92.5508,
+      "change": "-0.1768",
+      "pct": "-0.19%",
       "isUp": false,
-      "updatedAt": "2026-12-08T14:50:39.556Z"
+      "updatedAt": "2026-12-08T23:28:36.433Z"
     },
     {
       "symbol": "CRUDE BRENT",
-      "val": "$89.58",
-      "rawPrice": 89.58,
-      "change": "-0.31",
-      "pct": "-0.34%",
+      "val": "$90.65",
+      "rawPrice": 90.65,
+      "change": "-0.10",
+      "pct": "-0.11%",
       "isUp": false,
-      "updatedAt": "2026-12-08T14:50:41.191Z"
+      "updatedAt": "2026-12-08T23:28:38.067Z"
     }
   ],
   "sectors": [
@@ -140,6 +140,18 @@
         "Godrej Prop",
         "Macrotech"
       ]
+    },
+    {
+      "name": "NIFTY ENERGY",
+      "val": "37,168.00",
+      "pct": "+0.11%",
+      "change": "+40.05",
+      "isUp": true,
+      "stocks": [
+        "Reliance",
+        "NTPC",
+        "ONGC"
+      ]
     }
   ],
   "fiiDii": {
@@ -148,7 +160,7 @@
     "fiiIsBuy": false,
     "diiNet": "+14,879.40",
     "diiIsBuy": true,
-    "updatedAt": "2026-12-08T14:50:45.653Z"
+    "updatedAt": "2026-12-08T23:28:41.610Z"
   },
   "fiiDiiTable": {
     "days": [
