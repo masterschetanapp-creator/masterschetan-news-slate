@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T17:16:37.870Z",
+  "updatedAt": "2026-12-10T02:53:06.942Z",
   "ticker": [
     {
       "symbol": "SENSEX",
@@ -8,7 +8,7 @@
       "change": "+105.52",
       "pct": "+0.13%",
       "isUp": true,
-      "updatedAt": "2026-12-09T17:16:29.664Z"
+      "updatedAt": "2026-12-10T02:52:59.674Z"
     },
     {
       "symbol": "NIFTY 50",
@@ -17,7 +17,7 @@
       "change": "+28.00",
       "pct": "+0.11%",
       "isUp": true,
-      "updatedAt": "2026-12-09T17:16:29.973Z"
+      "updatedAt": "2026-12-10T02:52:59.903Z"
     },
     {
       "symbol": "BANK NIFTY",
@@ -26,34 +26,34 @@
       "change": "+140.30",
       "pct": "+0.22%",
       "isUp": true,
-      "updatedAt": "2026-12-09T17:16:30.385Z"
+      "updatedAt": "2026-12-10T02:53:00.205Z"
     },
     {
       "symbol": "GOLD (24K / 10g)",
-      "val": "₹1,28,701",
-      "rawPrice": 128701,
-      "change": "+14.40",
-      "pct": "+0.38%",
-      "isUp": true,
-      "updatedAt": "2026-12-09T17:16:32.686Z"
+      "val": "₹1,28,700",
+      "rawPrice": 128700,
+      "change": "-5.30",
+      "pct": "-0.14%",
+      "isUp": false,
+      "updatedAt": "2026-12-10T02:53:01.798Z"
     },
     {
       "symbol": "USD / INR",
-      "val": "₹92.62",
-      "rawPrice": 92.6224,
-      "change": "+0.0797",
-      "pct": "+0.09%",
-      "isUp": true,
-      "updatedAt": "2026-12-09T17:16:30.955Z"
+      "val": "₹92.49",
+      "rawPrice": 92.488,
+      "change": "-0.0099",
+      "pct": "-0.01%",
+      "isUp": false,
+      "updatedAt": "2026-12-10T02:53:00.388Z"
     },
     {
       "symbol": "CRUDE BRENT",
-      "val": "$87.88",
-      "rawPrice": 87.88,
-      "change": "-0.46",
-      "pct": "-0.52%",
+      "val": "$87.46",
+      "rawPrice": 87.46,
+      "change": "-0.30",
+      "pct": "-0.34%",
       "isUp": false,
-      "updatedAt": "2026-12-09T17:16:32.798Z"
+      "updatedAt": "2026-12-10T02:53:01.851Z"
     }
   ],
   "sectors": [
@@ -160,7 +160,7 @@
     "fiiIsBuy": true,
     "diiNet": "-654.44",
     "diiIsBuy": false,
-    "updatedAt": "2026-12-09T17:16:37.870Z"
+    "updatedAt": "2026-12-10T02:53:06.942Z"
   },
   "fiiDiiTable": {
     "days": [
@@ -872,15 +872,6 @@
   "calendar": [
     {
       "id": 1,
-      "title": "US Federal Open Market Committee (FOMC) Policy",
-      "date": "Dec 8 – Dec 9, 2026",
-      "category": "Global Central Bank",
-      "impact": "High Impact",
-      "desc": "US Fed interest rate guidance and dot-plot projections impacting global FII capital flows.",
-      "tagColor": "bg-blue-500/10 text-blue-600 border-blue-200"
-    },
-    {
-      "id": 2,
       "title": "India Retail CPI Inflation & IIP Data (Dec)",
       "date": "Dec 12, 2026",
       "category": "Macro Economic",
@@ -889,7 +880,7 @@
       "tagColor": "bg-red-500/10 text-red-600 border-red-200"
     },
     {
-      "id": 3,
+      "id": 2,
       "title": "Q3 Advance Tax Payment Deadline",
       "date": "Dec 15, 2026",
       "category": "Tax & Wealth",
@@ -898,13 +889,22 @@
       "tagColor": "bg-amber-500/10 text-amber-600 border-amber-200"
     },
     {
-      "id": 4,
+      "id": 3,
       "title": "India Retail CPI Inflation & IIP Data (Jan)",
       "date": "Jan 12, 2027",
       "category": "Macro Economic",
       "impact": "High Impact",
       "desc": "Monthly consumer inflation and industrial output release guiding RBI rate expectations.",
       "tagColor": "bg-red-500/10 text-red-600 border-red-200"
+    },
+    {
+      "id": 4,
+      "title": "Q3 Corporate Earnings Season Kickoff",
+      "date": "Jan 15, 2027",
+      "category": "Earnings",
+      "impact": "Medium Impact",
+      "desc": "Nifty 50 quarterly results across Banking, IT, Auto, and Consumer sectors.",
+      "tagColor": "bg-amber-500/10 text-amber-600 border-amber-200"
     }
   ]
 }
