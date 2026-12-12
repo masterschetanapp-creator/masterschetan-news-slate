@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T20:01:16.103Z",
+  "updatedAt": "2026-12-12T05:46:26.959Z",
   "ticker": [
     {
       "symbol": "SENSEX",
@@ -8,7 +8,7 @@
       "change": "+765.41",
       "pct": "+0.91%",
       "isUp": true,
-      "updatedAt": "2026-12-11T20:01:09.943Z"
+      "updatedAt": "2026-12-12T05:46:14.567Z"
     },
     {
       "symbol": "NIFTY 50",
@@ -17,7 +17,7 @@
       "change": "+202.35",
       "pct": "+0.79%",
       "isUp": true,
-      "updatedAt": "2026-12-11T20:01:10.480Z"
+      "updatedAt": "2026-12-12T05:46:15.094Z"
     },
     {
       "symbol": "BANK NIFTY",
@@ -26,16 +26,16 @@
       "change": "+683.35",
       "pct": "+1.07%",
       "isUp": true,
-      "updatedAt": "2026-12-11T20:01:11.062Z"
+      "updatedAt": "2026-12-12T05:46:15.415Z"
     },
     {
       "symbol": "GOLD (24K / 10g)",
-      "val": "₹1,27,241",
-      "rawPrice": 127241,
-      "change": "-1.50",
-      "pct": "-0.04%",
+      "val": "₹1,27,897",
+      "rawPrice": 127897,
+      "change": "-2.10",
+      "pct": "-0.06%",
       "isUp": false,
-      "updatedAt": "2026-12-11T20:01:12.658Z"
+      "updatedAt": "2026-12-12T05:46:22.763Z"
     },
     {
       "symbol": "USD / INR",
@@ -44,16 +44,16 @@
       "change": "-0.3469",
       "pct": "-0.37%",
       "isUp": false,
-      "updatedAt": "2026-12-11T20:01:11.262Z"
+      "updatedAt": "2026-12-12T05:46:15.650Z"
     },
     {
       "symbol": "CRUDE BRENT",
-      "val": "$82.95",
-      "rawPrice": 82.95,
-      "change": "-5.22",
-      "pct": "-5.92%",
+      "val": "$83.04",
+      "rawPrice": 83.04,
+      "change": "-5.13",
+      "pct": "-5.82%",
       "isUp": false,
-      "updatedAt": "2026-12-11T20:01:12.726Z"
+      "updatedAt": "2026-12-12T05:46:22.836Z"
     }
   ],
   "sectors": [
@@ -67,18 +67,6 @@
         "TCS",
         "Infosys",
         "Wipro"
-      ]
-    },
-    {
-      "name": "NIFTY BANK",
-      "val": "64,552.90",
-      "pct": "+1.07%",
-      "change": "+683.35",
-      "isUp": true,
-      "stocks": [
-        "HDFC",
-        "ICICI",
-        "SBI"
       ]
     },
     {
@@ -118,6 +106,18 @@
       ]
     },
     {
+      "name": "NIFTY METAL",
+      "val": "11,642.25",
+      "pct": "-0.87%",
+      "change": "-102.60",
+      "isUp": false,
+      "stocks": [
+        "Tata Steel",
+        "JSW",
+        "Hindalco"
+      ]
+    },
+    {
       "name": "NIFTY REALTY",
       "val": "946.55",
       "pct": "+1.13%",
@@ -148,7 +148,7 @@
     "fiiIsBuy": false,
     "diiNet": "+1,272.32",
     "diiIsBuy": true,
-    "updatedAt": "2026-12-11T20:01:16.103Z"
+    "updatedAt": "2026-12-12T05:46:26.959Z"
   },
   "fiiDiiTable": {
     "days": [
@@ -853,21 +853,6 @@
         "diiBuy": "—",
         "diiSell": "—",
         "diiNet": "+2,670.44",
-        "diiIsBuy": true
-      },
-      {
-        "isoDate": "2026-10-13",
-        "monthKey": "2026-10",
-        "dateStr": "13 Oct 2026",
-        "rawDate": "13-Oct-2026",
-        "hasGross": false,
-        "fiiBuy": "—",
-        "fiiSell": "—",
-        "fiiNet": "-1,305.13",
-        "fiiIsBuy": false,
-        "diiBuy": "—",
-        "diiSell": "—",
-        "diiNet": "+2,439.24",
         "diiIsBuy": true
       }
     ]
