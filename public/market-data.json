@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T05:46:26.959Z",
+  "updatedAt": "2026-12-12T07:02:24.345Z",
   "ticker": [
     {
       "symbol": "SENSEX",
@@ -8,7 +8,7 @@
       "change": "+765.41",
       "pct": "+0.91%",
       "isUp": true,
-      "updatedAt": "2026-12-12T05:46:14.567Z"
+      "updatedAt": "2026-12-12T07:02:18.134Z"
     },
     {
       "symbol": "NIFTY 50",
@@ -17,7 +17,7 @@
       "change": "+202.35",
       "pct": "+0.79%",
       "isUp": true,
-      "updatedAt": "2026-12-12T05:46:15.094Z"
+      "updatedAt": "2026-12-12T07:02:18.412Z"
     },
     {
       "symbol": "BANK NIFTY",
@@ -26,25 +26,16 @@
       "change": "+683.35",
       "pct": "+1.07%",
       "isUp": true,
-      "updatedAt": "2026-12-12T05:46:15.415Z"
+      "updatedAt": "2026-12-12T07:02:18.781Z"
     },
     {
       "symbol": "GOLD (24K / 10g)",
-      "val": "₹1,27,897",
-      "rawPrice": 127897,
+      "val": "₹1,27,240",
+      "rawPrice": 127240,
       "change": "-2.10",
       "pct": "-0.06%",
       "isUp": false,
-      "updatedAt": "2026-12-12T05:46:22.763Z"
-    },
-    {
-      "symbol": "USD / INR",
-      "val": "₹92.40",
-      "rawPrice": 92.3994,
-      "change": "-0.3469",
-      "pct": "-0.37%",
-      "isUp": false,
-      "updatedAt": "2026-12-12T05:46:15.650Z"
+      "updatedAt": "2026-12-12T07:02:20.514Z"
     },
     {
       "symbol": "CRUDE BRENT",
@@ -53,7 +44,7 @@
       "change": "-5.13",
       "pct": "-5.82%",
       "isUp": false,
-      "updatedAt": "2026-12-12T05:46:22.836Z"
+      "updatedAt": "2026-12-12T07:02:20.567Z"
     }
   ],
   "sectors": [
@@ -67,6 +58,18 @@
         "TCS",
         "Infosys",
         "Wipro"
+      ]
+    },
+    {
+      "name": "NIFTY BANK",
+      "val": "64,552.90",
+      "pct": "+1.07%",
+      "change": "+683.35",
+      "isUp": true,
+      "stocks": [
+        "HDFC",
+        "ICICI",
+        "SBI"
       ]
     },
     {
@@ -128,18 +131,6 @@
         "Godrej Prop",
         "Macrotech"
       ]
-    },
-    {
-      "name": "NIFTY ENERGY",
-      "val": "36,702.10",
-      "pct": "-0.09%",
-      "change": "-31.90",
-      "isUp": false,
-      "stocks": [
-        "Reliance",
-        "NTPC",
-        "ONGC"
-      ]
     }
   ],
   "fiiDii": {
@@ -148,7 +139,7 @@
     "fiiIsBuy": false,
     "diiNet": "+1,272.32",
     "diiIsBuy": true,
-    "updatedAt": "2026-12-12T05:46:26.959Z"
+    "updatedAt": "2026-12-12T07:02:24.345Z"
   },
   "fiiDiiTable": {
     "days": [
