@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T07:02:24.345Z",
+  "updatedAt": "2026-12-12T18:50:45.549Z",
   "ticker": [
     {
       "symbol": "SENSEX",
@@ -8,7 +8,7 @@
       "change": "+765.41",
       "pct": "+0.91%",
       "isUp": true,
-      "updatedAt": "2026-12-12T07:02:18.134Z"
+      "updatedAt": "2026-12-12T18:50:40.009Z"
     },
     {
       "symbol": "NIFTY 50",
@@ -17,7 +17,7 @@
       "change": "+202.35",
       "pct": "+0.79%",
       "isUp": true,
-      "updatedAt": "2026-12-12T07:02:18.412Z"
+      "updatedAt": "2026-12-12T18:50:40.342Z"
     },
     {
       "symbol": "BANK NIFTY",
@@ -26,7 +26,7 @@
       "change": "+683.35",
       "pct": "+1.07%",
       "isUp": true,
-      "updatedAt": "2026-12-12T07:02:18.781Z"
+      "updatedAt": "2026-12-12T18:50:40.576Z"
     },
     {
       "symbol": "GOLD (24K / 10g)",
@@ -35,7 +35,16 @@
       "change": "-2.10",
       "pct": "-0.06%",
       "isUp": false,
-      "updatedAt": "2026-12-12T07:02:20.514Z"
+      "updatedAt": "2026-12-12T18:50:42.495Z"
+    },
+    {
+      "symbol": "USD / INR",
+      "val": "₹92.40",
+      "rawPrice": 92.3994,
+      "change": "-0.3469",
+      "pct": "-0.37%",
+      "isUp": false,
+      "updatedAt": "2026-12-12T18:50:40.795Z"
     },
     {
       "symbol": "CRUDE BRENT",
@@ -44,7 +53,7 @@
       "change": "-5.13",
       "pct": "-5.82%",
       "isUp": false,
-      "updatedAt": "2026-12-12T07:02:20.567Z"
+      "updatedAt": "2026-12-12T18:50:42.552Z"
     }
   ],
   "sectors": [
@@ -131,6 +140,18 @@
         "Godrej Prop",
         "Macrotech"
       ]
+    },
+    {
+      "name": "NIFTY ENERGY",
+      "val": "36,702.10",
+      "pct": "-0.09%",
+      "change": "-31.90",
+      "isUp": false,
+      "stocks": [
+        "Reliance",
+        "NTPC",
+        "ONGC"
+      ]
     }
   ],
   "fiiDii": {
@@ -139,7 +160,7 @@
     "fiiIsBuy": false,
     "diiNet": "+1,272.32",
     "diiIsBuy": true,
-    "updatedAt": "2026-12-12T07:02:24.345Z"
+    "updatedAt": "2026-12-12T18:50:45.549Z"
   },
   "fiiDiiTable": {
     "days": [
@@ -851,15 +872,6 @@
   "calendar": [
     {
       "id": 1,
-      "title": "India Retail CPI Inflation & IIP Data (Dec)",
-      "date": "Dec 12, 2026",
-      "category": "Macro Economic",
-      "impact": "High Impact",
-      "desc": "Monthly consumer inflation and industrial output release guiding RBI rate expectations.",
-      "tagColor": "bg-red-500/10 text-red-600 border-red-200"
-    },
-    {
-      "id": 2,
       "title": "Q3 Advance Tax Payment Deadline",
       "date": "Dec 15, 2026",
       "category": "Tax & Wealth",
@@ -868,7 +880,7 @@
       "tagColor": "bg-amber-500/10 text-amber-600 border-amber-200"
     },
     {
-      "id": 3,
+      "id": 2,
       "title": "India Retail CPI Inflation & IIP Data (Jan)",
       "date": "Jan 12, 2027",
       "category": "Macro Economic",
@@ -877,13 +889,22 @@
       "tagColor": "bg-red-500/10 text-red-600 border-red-200"
     },
     {
-      "id": 4,
+      "id": 3,
       "title": "Q3 Corporate Earnings Season Kickoff",
       "date": "Jan 15, 2027",
       "category": "Earnings",
       "impact": "Medium Impact",
       "desc": "Nifty 50 quarterly results across Banking, IT, Auto, and Consumer sectors.",
       "tagColor": "bg-amber-500/10 text-amber-600 border-amber-200"
+    },
+    {
+      "id": 4,
+      "title": "US Federal Open Market Committee (FOMC) Policy",
+      "date": "Jan 28 – Jan 29, 2027",
+      "category": "Global Central Bank",
+      "impact": "High Impact",
+      "desc": "US Fed interest rate guidance and dot-plot projections impacting global FII capital flows.",
+      "tagColor": "bg-blue-500/10 text-blue-600 border-blue-200"
     }
   ]
 }
