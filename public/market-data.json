@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T05:35:43.953Z",
+  "updatedAt": "2026-12-13T18:20:35.061Z",
   "ticker": [
     {
       "symbol": "SENSEX",
@@ -8,7 +8,7 @@
       "change": "+765.41",
       "pct": "+0.91%",
       "isUp": true,
-      "updatedAt": "2026-12-13T05:35:36.786Z"
+      "updatedAt": "2026-12-13T18:20:28.053Z"
     },
     {
       "symbol": "NIFTY 50",
@@ -17,7 +17,7 @@
       "change": "+202.35",
       "pct": "+0.79%",
       "isUp": true,
-      "updatedAt": "2026-12-13T05:35:37.102Z"
+      "updatedAt": "2026-12-13T18:20:28.552Z"
     },
     {
       "symbol": "BANK NIFTY",
@@ -26,7 +26,7 @@
       "change": "+683.35",
       "pct": "+1.07%",
       "isUp": true,
-      "updatedAt": "2026-12-13T05:35:37.453Z"
+      "updatedAt": "2026-12-13T18:20:28.871Z"
     },
     {
       "symbol": "GOLD (24K / 10g)",
@@ -35,7 +35,7 @@
       "change": "-2.10",
       "pct": "-0.06%",
       "isUp": false,
-      "updatedAt": "2026-12-13T05:35:39.175Z"
+      "updatedAt": "2026-12-13T18:20:30.750Z"
     },
     {
       "symbol": "USD / INR",
@@ -44,7 +44,7 @@
       "change": "-0.3469",
       "pct": "-0.37%",
       "isUp": false,
-      "updatedAt": "2026-12-13T05:35:37.690Z"
+      "updatedAt": "2026-12-13T18:20:29.110Z"
     },
     {
       "symbol": "CRUDE BRENT",
@@ -53,7 +53,7 @@
       "change": "-5.13",
       "pct": "-5.82%",
       "isUp": false,
-      "updatedAt": "2026-12-13T05:35:39.225Z"
+      "updatedAt": "2026-12-13T18:20:30.860Z"
     }
   ],
   "sectors": [
@@ -79,18 +79,6 @@
         "HDFC",
         "ICICI",
         "SBI"
-      ]
-    },
-    {
-      "name": "NIFTY AUTO",
-      "val": "28,700.35",
-      "pct": "+1.64%",
-      "change": "+464.45",
-      "isUp": true,
-      "stocks": [
-        "Tata Motors",
-        "M&M",
-        "Maruti"
       ]
     },
     {
@@ -160,7 +148,7 @@
     "fiiIsBuy": false,
     "diiNet": "+1,272.32",
     "diiIsBuy": true,
-    "updatedAt": "2026-12-13T05:35:43.953Z"
+    "updatedAt": "2026-12-13T18:20:35.061Z"
   },
   "fiiDiiTable": {
     "days": [
