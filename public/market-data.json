@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T18:50:45.549Z",
+  "updatedAt": "2026-12-13T04:18:16.486Z",
   "ticker": [
     {
       "symbol": "SENSEX",
@@ -8,7 +8,7 @@
       "change": "+765.41",
       "pct": "+0.91%",
       "isUp": true,
-      "updatedAt": "2026-12-12T18:50:40.009Z"
+      "updatedAt": "2026-12-13T04:18:09.341Z"
     },
     {
       "symbol": "NIFTY 50",
@@ -17,7 +17,7 @@
       "change": "+202.35",
       "pct": "+0.79%",
       "isUp": true,
-      "updatedAt": "2026-12-12T18:50:40.342Z"
+      "updatedAt": "2026-12-13T04:18:09.648Z"
     },
     {
       "symbol": "BANK NIFTY",
@@ -26,7 +26,7 @@
       "change": "+683.35",
       "pct": "+1.07%",
       "isUp": true,
-      "updatedAt": "2026-12-12T18:50:40.576Z"
+      "updatedAt": "2026-12-13T04:18:09.904Z"
     },
     {
       "symbol": "GOLD (24K / 10g)",
@@ -35,7 +35,7 @@
       "change": "-2.10",
       "pct": "-0.06%",
       "isUp": false,
-      "updatedAt": "2026-12-12T18:50:42.495Z"
+      "updatedAt": "2026-12-13T04:18:11.840Z"
     },
     {
       "symbol": "USD / INR",
@@ -44,7 +44,7 @@
       "change": "-0.3469",
       "pct": "-0.37%",
       "isUp": false,
-      "updatedAt": "2026-12-12T18:50:40.795Z"
+      "updatedAt": "2026-12-13T04:18:10.094Z"
     },
     {
       "symbol": "CRUDE BRENT",
@@ -53,7 +53,7 @@
       "change": "-5.13",
       "pct": "-5.82%",
       "isUp": false,
-      "updatedAt": "2026-12-12T18:50:42.552Z"
+      "updatedAt": "2026-12-13T04:18:11.946Z"
     }
   ],
   "sectors": [
@@ -160,7 +160,7 @@
     "fiiIsBuy": false,
     "diiNet": "+1,272.32",
     "diiIsBuy": true,
-    "updatedAt": "2026-12-12T18:50:45.549Z"
+    "updatedAt": "2026-12-13T04:18:16.486Z"
   },
   "fiiDiiTable": {
     "days": [
@@ -850,21 +850,6 @@
         "diiBuy": "—",
         "diiSell": "—",
         "diiNet": "+3,319.39",
-        "diiIsBuy": true
-      },
-      {
-        "isoDate": "2026-10-14",
-        "monthKey": "2026-10",
-        "dateStr": "14 Oct 2026",
-        "rawDate": "14-Oct-2026",
-        "hasGross": false,
-        "fiiBuy": "—",
-        "fiiSell": "—",
-        "fiiNet": "-1,857.44",
-        "fiiIsBuy": false,
-        "diiBuy": "—",
-        "diiSell": "—",
-        "diiNet": "+2,670.44",
         "diiIsBuy": true
       }
     ]
