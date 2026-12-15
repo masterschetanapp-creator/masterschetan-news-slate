@@ -1,61 +1,61 @@
 {
-  "updatedAt": "2026-12-15T09:59:01.164Z",
+  "updatedAt": "2026-12-15T11:21:15.607Z",
   "ticker": [
     {
-      "symbol": "NIFTY 50",
-      "val": "25,929.25",
-      "rawPrice": 25929.25,
-      "change": "-2.25",
-      "pct": "-0.01%",
+      "symbol": "SENSEX",
+      "val": "84,459.91",
+      "rawPrice": 84459.91,
+      "change": "-142.64",
+      "pct": "-0.17%",
       "isUp": false,
-      "updatedAt": "2026-12-15T09:58:54.612Z"
+      "updatedAt": "2026-12-15T11:21:10.137Z"
     },
     {
-      "symbol": "BANK NIFTY",
-      "val": "64,219.75",
-      "rawPrice": 64219.75,
-      "change": "-171.90",
-      "pct": "-0.27%",
+      "symbol": "NIFTY 50",
+      "val": "25,900.60",
+      "rawPrice": 25900.6,
+      "change": "-30.90",
+      "pct": "-0.12%",
       "isUp": false,
-      "updatedAt": "2026-12-15T09:58:54.873Z"
+      "updatedAt": "2026-12-15T11:21:10.348Z"
     },
     {
       "symbol": "GOLD (24K / 10g)",
       "val": "₹1,25,956",
       "rawPrice": 125956,
-      "change": "+36.80",
-      "pct": "+1.00%",
+      "change": "+33.30",
+      "pct": "+0.90%",
       "isUp": true,
-      "updatedAt": "2026-12-15T09:58:56.812Z"
+      "updatedAt": "2026-12-15T11:21:12.322Z"
     },
     {
       "symbol": "CRUDE BRENT",
-      "val": "$82.58",
-      "rawPrice": 82.58,
-      "change": "-0.72",
-      "pct": "-0.86%",
+      "val": "$82.50",
+      "rawPrice": 82.5,
+      "change": "-0.80",
+      "pct": "-0.96%",
       "isUp": false,
-      "updatedAt": "2026-12-15T09:58:56.889Z"
+      "updatedAt": "2026-12-15T11:21:12.396Z"
     }
   ],
   "sectors": [
     {
-      "name": "NIFTY BANK",
-      "val": "64,219.75",
-      "pct": "-0.27%",
-      "change": "-171.90",
-      "isUp": false,
+      "name": "NIFTY AUTO",
+      "val": "28,906.65",
+      "pct": "+0.81%",
+      "change": "+230.90",
+      "isUp": true,
       "stocks": [
-        "HDFC",
-        "ICICI",
-        "SBI"
+        "Tata Motors",
+        "M&M",
+        "Maruti"
       ]
     },
     {
       "name": "NIFTY PHARMA",
-      "val": "31,039.30",
-      "pct": "+1.36%",
-      "change": "+416.05",
+      "val": "30,997.65",
+      "pct": "+1.22%",
+      "change": "+374.40",
       "isUp": true,
       "stocks": [
         "Sun Pharma",
@@ -65,9 +65,9 @@
     },
     {
       "name": "NIFTY FMCG",
-      "val": "48,567.35",
-      "pct": "-0.48%",
-      "change": "-233.20",
+      "val": "48,576.30",
+      "pct": "-0.46%",
+      "change": "-224.25",
       "isUp": false,
       "stocks": [
         "ITC",
@@ -77,26 +77,14 @@
     },
     {
       "name": "NIFTY METAL",
-      "val": "11,674.65",
-      "pct": "-0.02%",
-      "change": "-1.95",
+      "val": "11,640.10",
+      "pct": "-0.31%",
+      "change": "-36.50",
       "isUp": false,
       "stocks": [
         "Tata Steel",
         "JSW",
         "Hindalco"
-      ]
-    },
-    {
-      "name": "NIFTY ENERGY",
-      "val": "36,389.55",
-      "pct": "-0.73%",
-      "change": "-267.45",
-      "isUp": false,
-      "stocks": [
-        "Reliance",
-        "NTPC",
-        "ONGC"
       ]
     }
   ],
@@ -106,7 +94,7 @@
     "fiiIsBuy": true,
     "diiNet": "+812.33",
     "diiIsBuy": true,
-    "updatedAt": "2026-12-15T09:59:01.164Z"
+    "updatedAt": "2026-12-15T11:21:15.607Z"
   },
   "fiiDiiTable": {
     "days": [
