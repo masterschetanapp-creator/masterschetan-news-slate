@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T11:21:15.607Z",
+  "updatedAt": "2026-12-15T23:44:13.071Z",
   "ticker": [
     {
       "symbol": "SENSEX",
@@ -8,7 +8,7 @@
       "change": "-142.64",
       "pct": "-0.17%",
       "isUp": false,
-      "updatedAt": "2026-12-15T11:21:10.137Z"
+      "updatedAt": "2026-12-15T23:44:08.609Z"
     },
     {
       "symbol": "NIFTY 50",
@@ -17,87 +17,120 @@
       "change": "-30.90",
       "pct": "-0.12%",
       "isUp": false,
-      "updatedAt": "2026-12-15T11:21:10.348Z"
+      "updatedAt": "2026-12-15T23:44:08.855Z"
+    },
+    {
+      "symbol": "BANK NIFTY",
+      "val": "64,081.75",
+      "rawPrice": 64081.75,
+      "change": "-309.90",
+      "pct": "-0.48%",
+      "isUp": false,
+      "updatedAt": "2026-12-15T23:44:09.062Z"
     },
     {
       "symbol": "GOLD (24K / 10g)",
-      "val": "₹1,25,956",
-      "rawPrice": 125956,
-      "change": "+33.30",
-      "pct": "+0.90%",
-      "isUp": true,
-      "updatedAt": "2026-12-15T11:21:12.322Z"
+      "val": "₹1,25,690",
+      "rawPrice": 125690,
+      "change": "-17.10",
+      "pct": "-0.46%",
+      "isUp": false,
+      "updatedAt": "2026-12-15T23:44:10.913Z"
+    },
+    {
+      "symbol": "USD / INR",
+      "val": "₹92.01",
+      "rawPrice": 92.0104,
+      "change": "-0.1721",
+      "pct": "-0.19%",
+      "isUp": false,
+      "updatedAt": "2026-12-15T23:44:09.288Z"
     },
     {
       "symbol": "CRUDE BRENT",
-      "val": "$82.50",
-      "rawPrice": 82.5,
-      "change": "-0.80",
-      "pct": "-0.96%",
-      "isUp": false,
-      "updatedAt": "2026-12-15T11:21:12.396Z"
+      "val": "$81.78",
+      "rawPrice": 81.78,
+      "change": "+0.00",
+      "pct": "+0.00%",
+      "isUp": null,
+      "updatedAt": "2026-12-15T23:44:11.014Z"
     }
   ],
   "sectors": [
     {
-      "name": "NIFTY AUTO",
-      "val": "28,906.65",
-      "pct": "+0.81%",
-      "change": "+230.90",
-      "isUp": true,
       "stocks": [
         "Tata Motors",
         "M&M",
         "Maruti"
-      ]
+      ],
+      "change": "+230.90",
+      "name": "NIFTY AUTO",
+      "val": "28,906.65",
+      "isUp": true,
+      "pct": "+0.81%"
     },
     {
-      "name": "NIFTY PHARMA",
       "val": "30,997.65",
-      "pct": "+1.22%",
-      "change": "+374.40",
       "isUp": true,
       "stocks": [
         "Sun Pharma",
         "Cipla",
         "Dr Reddy"
-      ]
+      ],
+      "change": "+374.40",
+      "name": "NIFTY PHARMA",
+      "pct": "+1.22%"
     },
     {
-      "name": "NIFTY FMCG",
-      "val": "48,576.30",
       "pct": "-0.46%",
-      "change": "-224.25",
       "isUp": false,
       "stocks": [
         "ITC",
         "HUL",
         "Nestle"
-      ]
+      ],
+      "change": "-224.25",
+      "name": "NIFTY FMCG",
+      "val": "48,576.30"
     },
     {
-      "name": "NIFTY METAL",
+      "isUp": false,
       "val": "11,640.10",
       "pct": "-0.31%",
-      "change": "-36.50",
-      "isUp": false,
       "stocks": [
         "Tata Steel",
         "JSW",
         "Hindalco"
-      ]
+      ],
+      "change": "-36.50",
+      "name": "NIFTY METAL"
     }
   ],
   "fiiDii": {
-    "sessionDate": "14 Dec 2026",
-    "fiiNet": "+1,741.99",
+    "sessionDate": "15 Dec 2026",
+    "fiiNet": "+1,068.20",
     "fiiIsBuy": true,
-    "diiNet": "+812.33",
-    "diiIsBuy": true,
-    "updatedAt": "2026-12-15T11:21:15.607Z"
+    "diiNet": "-2,475.95",
+    "diiIsBuy": false,
+    "updatedAt": "2026-12-15T23:44:13.071Z"
   },
   "fiiDiiTable": {
     "days": [
+      {
+        "isoDate": "2026-12-15",
+        "monthKey": "2026-12",
+        "dateStr": "15 Dec 2026",
+        "rawDate": "15-Dec-2026",
+        "hasGross": true,
+        "fiiBuy": "16,772.64",
+        "fiiSell": "15,704.44",
+        "fiiNet": "+1,068.20",
+        "fiiIsBuy": true,
+        "diiBuy": "11,557.60",
+        "diiSell": "14,033.55",
+        "diiNet": "-2,475.95",
+        "diiIsBuy": false
+      },
       {
         "isoDate": "2026-12-14",
         "monthKey": "2026-12",
@@ -157,35 +190,35 @@
         "diiSell": "15,623.98",
         "diiNet": "-654.44",
         "diiIsBuy": false
-      },
-      {
-        "isoDate": "2026-12-08",
-        "monthKey": "2026-12",
-        "dateStr": "08 Dec 2026",
-        "rawDate": "08-Dec-2026",
-        "hasGross": true,
-        "fiiBuy": "18,907.62",
-        "fiiSell": "29,138.01",
-        "fiiNet": "-10,230.39",
-        "fiiIsBuy": false,
-        "diiBuy": "30,565.22",
-        "diiSell": "15,685.82",
-        "diiNet": "+14,879.40",
-        "diiIsBuy": true
       }
     ],
     "mtd": {
       "label": "Month till date (Dec 2026)",
-      "fiiBuy": "1,63,300.67",
-      "fiiSell": "1,62,811.94",
-      "fiiNet": "+488.63",
+      "fiiBuy": "1,80,073.31",
+      "fiiSell": "1,78,516.38",
+      "fiiNet": "+1,556.83",
       "fiiIsBuy": true,
-      "diiBuy": "1,76,193.13",
-      "diiSell": "1,49,684.57",
-      "diiNet": "+26,508.56",
+      "diiBuy": "1,87,750.73",
+      "diiSell": "1,63,718.12",
+      "diiNet": "+24,032.61",
       "diiIsBuy": true
     },
     "history": [
+      {
+        "isoDate": "2026-12-15",
+        "monthKey": "2026-12",
+        "dateStr": "15 Dec 2026",
+        "rawDate": "15-Dec-2026",
+        "hasGross": true,
+        "fiiBuy": "16,772.64",
+        "fiiSell": "15,704.44",
+        "fiiNet": "+1,068.20",
+        "fiiIsBuy": true,
+        "diiBuy": "11,557.60",
+        "diiSell": "14,033.55",
+        "diiNet": "-2,475.95",
+        "diiIsBuy": false
+      },
       {
         "isoDate": "2026-12-14",
         "monthKey": "2026-12",
@@ -776,15 +809,6 @@
   "calendar": [
     {
       "id": 1,
-      "title": "Q3 Advance Tax Payment Deadline",
-      "date": "Dec 15, 2026",
-      "category": "Tax & Wealth",
-      "impact": "Medium Impact",
-      "desc": "75% cumulative advance tax deadline for businesses, professionals, and capital gains.",
-      "tagColor": "bg-amber-500/10 text-amber-600 border-amber-200"
-    },
-    {
-      "id": 2,
       "title": "India Retail CPI Inflation & IIP Data (Jan)",
       "date": "Jan 12, 2027",
       "category": "Macro Economic",
@@ -793,7 +817,7 @@
       "tagColor": "bg-red-500/10 text-red-600 border-red-200"
     },
     {
-      "id": 3,
+      "id": 2,
       "title": "Q3 Corporate Earnings Season Kickoff",
       "date": "Jan 15, 2027",
       "category": "Earnings",
@@ -802,13 +826,22 @@
       "tagColor": "bg-amber-500/10 text-amber-600 border-amber-200"
     },
     {
-      "id": 4,
+      "id": 3,
       "title": "US Federal Open Market Committee (FOMC) Policy",
       "date": "Jan 28 – Jan 29, 2027",
       "category": "Global Central Bank",
       "impact": "High Impact",
       "desc": "US Fed interest rate guidance and dot-plot projections impacting global FII capital flows.",
       "tagColor": "bg-blue-500/10 text-blue-600 border-blue-200"
+    },
+    {
+      "id": 4,
+      "title": "Union Budget & Direct/Indirect Tax Proposals",
+      "date": "Feb 1, 2027",
+      "category": "Fiscal Policy",
+      "impact": "High Impact",
+      "desc": "Annual Union Budget capex allocation, fiscal deficit target, and personal tax changes.",
+      "tagColor": "bg-red-500/10 text-red-600 border-red-200"
     }
   ]
 }
