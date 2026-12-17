@@ -1,97 +1,112 @@
 {
-  "updatedAt": "2026-12-17T10:27:33.414Z",
+  "updatedAt": "2026-12-17T17:53:08.213Z",
   "ticker": [
     {
       "symbol": "GOLD (24K / 10g)",
-      "val": "₹1,25,494",
-      "rawPrice": 125494,
-      "change": "+66.10",
-      "pct": "+1.82%",
+      "val": "₹1,25,548",
+      "rawPrice": 125548,
+      "change": "+81.90",
+      "pct": "+2.25%",
       "isUp": true,
-      "updatedAt": "2026-12-17T10:27:31.194Z"
+      "updatedAt": "2026-12-17T17:53:05.894Z"
     },
     {
       "symbol": "CRUDE BRENT",
-      "val": "$86.01",
-      "rawPrice": 86.01,
-      "change": "+1.41",
-      "pct": "+1.67%",
+      "val": "$87.09",
+      "rawPrice": 87.09,
+      "change": "+2.49",
+      "pct": "+2.94%",
       "isUp": true,
-      "updatedAt": "2026-12-17T10:27:31.294Z"
+      "updatedAt": "2026-12-17T17:53:05.951Z"
     }
   ],
   "sectors": [
     {
-      "val": "32,906.10",
-      "isUp": false,
       "stocks": [
         "TCS",
         "Infosys",
         "Wipro"
       ],
-      "pct": "-2.84%",
+      "isUp": false,
+      "name": "NIFTY IT",
       "change": "-960.95",
-      "name": "NIFTY IT"
+      "val": "32,906.10",
+      "pct": "-2.84%"
     },
     {
-      "name": "NIFTY BANK",
       "stocks": [
         "HDFC",
         "ICICI",
         "SBI"
       ],
-      "change": "-917.05",
-      "val": "63,164.70",
+      "pct": "-1.43%",
       "isUp": false,
-      "pct": "-1.43%"
+      "val": "63,164.70",
+      "change": "-917.05",
+      "name": "NIFTY BANK"
     },
     {
-      "name": "NIFTY AUTO",
-      "change": "-376.00",
-      "val": "28,530.65",
+      "isUp": false,
       "stocks": [
         "Tata Motors",
         "M&M",
         "Maruti"
       ],
       "pct": "-1.30%",
-      "isUp": false
+      "change": "-376.00",
+      "name": "NIFTY AUTO",
+      "val": "28,530.65"
     },
     {
+      "val": "11,660.00",
       "name": "NIFTY METAL",
-      "change": "+19.90",
-      "pct": "+0.17%",
       "stocks": [
         "Tata Steel",
         "JSW",
         "Hindalco"
       ],
-      "val": "11,660.00",
+      "pct": "+0.17%",
+      "change": "+19.90",
       "isUp": true
     },
     {
-      "change": "-7.10",
-      "name": "NIFTY REALTY",
       "val": "947.20",
       "isUp": false,
-      "pct": "-0.74%",
       "stocks": [
         "DLF",
         "Godrej Prop",
         "Macrotech"
-      ]
+      ],
+      "pct": "-0.74%",
+      "change": "-7.10",
+      "name": "NIFTY REALTY"
     }
   ],
   "fiiDii": {
-    "sessionDate": "16 Dec 2026",
-    "fiiNet": "+1,984.41",
+    "sessionDate": "17 Dec 2026",
+    "fiiNet": "+1,472.66",
     "fiiIsBuy": true,
-    "diiNet": "-426.36",
-    "diiIsBuy": false,
-    "updatedAt": "2026-12-17T10:27:33.414Z"
+    "diiNet": "+1,350.49",
+    "diiIsBuy": true,
+    "updatedAt": "2026-12-17T17:53:08.213Z"
   },
   "fiiDiiTable": {
     "days": [
+      {
+        "isoDate": "2026-12-17",
+        "monthKey": "2026-12",
+        "dateStr": "17 Dec 2026",
+        "rawDate": "17-Dec-2026",
+        "hasGross": true,
+        "fiiBuy": "14,220.80",
+        "fiiSell": "12,748.14",
+        "fiiNet": "+1,472.66",
+        "fiiIsBuy": true,
+        "diiBuy": "15,790.01",
+        "diiSell": "14,439.52",
+        "diiNet": "+1,350.49",
+        "diiIsBuy": true
+      },
       {
         "isoDate": "2026-12-16",
         "monthKey": "2026-12",
@@ -151,35 +166,35 @@
         "diiSell": "14,041.78",
         "diiNet": "+1,272.32",
         "diiIsBuy": true
-      },
-      {
-        "isoDate": "2026-12-10",
-        "monthKey": "2026-12",
-        "dateStr": "10 Dec 2026",
-        "rawDate": "10-Dec-2026",
-        "hasGross": true,
-        "fiiBuy": "19,896.43",
-        "fiiSell": "14,910.87",
-        "fiiNet": "+4,985.56",
-        "fiiIsBuy": true,
-        "diiBuy": "18,962.28",
-        "diiSell": "15,017.89",
-        "diiNet": "+3,944.39",
-        "diiIsBuy": true
       }
     ],
     "mtd": {
       "label": "Month till date (Dec 2026)",
-      "fiiBuy": "1,95,239.27",
-      "fiiSell": "1,91,697.93",
-      "fiiNet": "+3,541.24",
+      "fiiBuy": "2,09,460.07",
+      "fiiSell": "2,04,446.07",
+      "fiiNet": "+5,013.90",
       "fiiIsBuy": true,
-      "diiBuy": "2,04,641.67",
-      "diiSell": "1,81,035.42",
-      "diiNet": "+23,606.25",
+      "diiBuy": "2,20,431.68",
+      "diiSell": "1,95,474.94",
+      "diiNet": "+24,956.74",
       "diiIsBuy": true
     },
     "history": [
+      {
+        "isoDate": "2026-12-17",
+        "monthKey": "2026-12",
+        "dateStr": "17 Dec 2026",
+        "rawDate": "17-Dec-2026",
+        "hasGross": true,
+        "fiiBuy": "14,220.80",
+        "fiiSell": "12,748.14",
+        "fiiNet": "+1,472.66",
+        "fiiIsBuy": true,
+        "diiBuy": "15,790.01",
+        "diiSell": "14,439.52",
+        "diiNet": "+1,350.49",
+        "diiIsBuy": true
+      },
       {
         "isoDate": "2026-12-16",
         "monthKey": "2026-12",
