@@ -1,41 +1,40 @@
 {
-  "updatedAt": "2026-12-17T18:57:31.241Z",
+  "updatedAt": "2026-12-18T09:59:09.949Z",
   "ticker": [
     {
       "symbol": "GOLD (24K / 10g)",
-      "val": "₹1,25,548",
-      "rawPrice": 125548,
-      "change": "+85.20",
-      "pct": "+2.34%",
-      "isUp": true,
-      "updatedAt": "2026-12-17T18:57:29.845Z"
+      "val": "₹1,25,615",
+      "rawPrice": 125615,
+      "change": "-68.00",
+      "pct": "-1.82%",
+      "isUp": false,
+      "updatedAt": "2026-12-18T09:59:07.929Z"
     },
     {
       "symbol": "CRUDE BRENT",
-      "val": "$87.13",
-      "rawPrice": 87.13,
-      "change": "+2.53",
-      "pct": "+2.99%",
-      "isUp": true,
-      "updatedAt": "2026-12-17T18:57:29.894Z"
+      "val": "$86.82",
+      "rawPrice": 86.82,
+      "change": "-0.89",
+      "pct": "-1.01%",
+      "isUp": false,
+      "updatedAt": "2026-12-18T09:59:07.983Z"
     }
   ],
   "sectors": [
     {
-      "val": "32,906.10",
-      "name": "NIFTY IT",
-      "pct": "-2.84%",
-      "change": "-960.95",
       "stocks": [
         "TCS",
         "Infosys",
         "Wipro"
       ],
+      "change": "-960.95",
+      "name": "NIFTY IT",
+      "val": "32,906.10",
+      "pct": "-2.84%",
       "isUp": false
     },
     {
-      "pct": "-1.43%",
-      "isUp": false,
+      "val": "63,164.70",
       "name": "NIFTY BANK",
       "change": "-917.05",
       "stocks": [
@@ -43,35 +42,34 @@
         "ICICI",
         "SBI"
       ],
-      "val": "63,164.70"
+      "isUp": false,
+      "pct": "-1.43%"
     },
     {
       "val": "28,530.65",
-      "name": "NIFTY AUTO",
-      "change": "-376.00",
+      "isUp": false,
       "stocks": [
         "Tata Motors",
         "M&M",
         "Maruti"
       ],
-      "isUp": false,
+      "change": "-376.00",
+      "name": "NIFTY AUTO",
       "pct": "-1.30%"
     },
     {
-      "name": "NIFTY METAL",
-      "pct": "+0.17%",
+      "isUp": true,
+      "change": "+19.90",
       "stocks": [
         "Tata Steel",
         "JSW",
         "Hindalco"
       ],
-      "change": "+19.90",
-      "isUp": true,
-      "val": "11,660.00"
+      "pct": "+0.17%",
+      "val": "11,660.00",
+      "name": "NIFTY METAL"
     },
     {
-      "val": "947.20",
-      "isUp": false,
       "change": "-7.10",
       "stocks": [
         "DLF",
@@ -79,7 +77,9 @@
         "Macrotech"
       ],
       "name": "NIFTY REALTY",
-      "pct": "-0.74%"
+      "val": "947.20",
+      "pct": "-0.74%",
+      "isUp": false
     }
   ],
   "fiiDii": {
@@ -88,7 +88,7 @@
     "fiiIsBuy": true,
     "diiNet": "+1,350.49",
     "diiIsBuy": true,
-    "updatedAt": "2026-12-17T18:57:31.241Z"
+    "updatedAt": "2026-12-18T09:59:09.949Z"
   },
   "fiiDiiTable": {
     "days": [
@@ -793,21 +793,6 @@
         "diiBuy": "—",
         "diiSell": "—",
         "diiNet": "+1,614.32",
-        "diiIsBuy": true
-      },
-      {
-        "isoDate": "2026-10-19",
-        "monthKey": "2026-10",
-        "dateStr": "19 Oct 2026",
-        "rawDate": "19-Oct-2026",
-        "hasGross": false,
-        "fiiBuy": "—",
-        "fiiSell": "—",
-        "fiiNet": "-1,148.64",
-        "fiiIsBuy": false,
-        "diiBuy": "—",
-        "diiSell": "—",
-        "diiNet": "+3,201.19",
         "diiIsBuy": true
       }
     ]
