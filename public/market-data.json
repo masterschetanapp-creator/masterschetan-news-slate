@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T18:40:02.904Z",
+  "updatedAt": "2026-12-25T19:43:50.684Z",
   "ticker": [
     {
       "symbol": "GOLD (24K / 10g)",
@@ -8,7 +8,7 @@
       "change": "+0.00",
       "pct": "+0.00%",
       "isUp": true,
-      "updatedAt": "2026-12-25T18:40:01.779Z"
+      "updatedAt": "2026-12-25T19:43:48.771Z"
     },
     {
       "symbol": "CRUDE BRENT",
@@ -17,69 +17,69 @@
       "change": "+0.00",
       "pct": "+0.00%",
       "isUp": null,
-      "updatedAt": "2026-12-25T18:40:01.820Z"
+      "updatedAt": "2026-12-25T19:43:48.865Z"
     }
   ],
   "sectors": [
     {
+      "name": "NIFTY IT",
       "stocks": [
         "TCS",
         "Infosys",
         "Wipro"
       ],
       "change": "-960.95",
-      "name": "NIFTY IT",
+      "pct": "-2.84%",
       "val": "32,906.10",
-      "isUp": false,
-      "pct": "-2.84%"
+      "isUp": false
     },
     {
-      "change": "-917.05",
+      "isUp": false,
+      "pct": "-1.43%",
+      "val": "63,164.70",
       "stocks": [
         "HDFC",
         "ICICI",
         "SBI"
       ],
-      "isUp": false,
-      "pct": "-1.43%",
-      "val": "63,164.70",
+      "change": "-917.05",
       "name": "NIFTY BANK"
     },
     {
+      "change": "-376.00",
       "stocks": [
         "Tata Motors",
         "M&M",
         "Maruti"
       ],
-      "change": "-376.00",
       "isUp": false,
+      "pct": "-1.30%",
       "val": "28,530.65",
-      "name": "NIFTY AUTO",
-      "pct": "-1.30%"
+      "name": "NIFTY AUTO"
     },
     {
+      "name": "NIFTY METAL",
+      "pct": "+0.17%",
+      "change": "+19.90",
       "stocks": [
         "Tata Steel",
         "JSW",
         "Hindalco"
       ],
-      "change": "+19.90",
-      "name": "NIFTY METAL",
       "val": "11,660.00",
-      "isUp": true,
-      "pct": "+0.17%"
+      "isUp": true
     },
     {
-      "pct": "-0.74%",
-      "name": "NIFTY REALTY",
-      "val": "947.20",
-      "change": "-7.10",
       "stocks": [
         "DLF",
         "Godrej Prop",
         "Macrotech"
       ],
-      "isUp": false
+      "change": "-7.10",
+      "isUp": false,
+      "val": "947.20",
+      "name": "NIFTY REALTY",
+      "pct": "-0.74%"
     }
   ],
   "fiiDii": {
@@ -88,7 +88,7 @@
     "fiiIsBuy": false,
     "diiNet": "+2,211.20",
     "diiIsBuy": true,
-    "updatedAt": "2026-12-25T18:40:02.904Z"
+    "updatedAt": "2026-12-25T19:43:50.684Z"
   },
   "fiiDiiTable": {
     "days": [
