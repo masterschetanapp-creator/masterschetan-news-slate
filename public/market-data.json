@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T10:32:19.407Z",
+  "updatedAt": "2026-12-26T17:37:34.855Z",
   "ticker": [
     {
       "symbol": "GOLD (24K / 10g)",
@@ -8,7 +8,7 @@
       "change": "+0.00",
       "pct": "+0.00%",
       "isUp": true,
-      "updatedAt": "2026-12-26T10:32:16.325Z"
+      "updatedAt": "2026-12-26T17:37:32.752Z"
     },
     {
       "symbol": "CRUDE BRENT",
@@ -17,68 +17,68 @@
       "change": "+0.00",
       "pct": "+0.00%",
       "isUp": null,
-      "updatedAt": "2026-12-26T10:32:16.423Z"
+      "updatedAt": "2026-12-26T17:37:32.791Z"
     }
   ],
   "sectors": [
     {
-      "change": "-960.95",
       "val": "32,906.10",
-      "isUp": false,
       "name": "NIFTY IT",
-      "pct": "-2.84%",
       "stocks": [
         "TCS",
         "Infosys",
         "Wipro"
-      ]
+      ],
+      "change": "-960.95",
+      "pct": "-2.84%",
+      "isUp": false
     },
     {
+      "val": "63,164.70",
+      "change": "-917.05",
+      "name": "NIFTY BANK",
+      "pct": "-1.43%",
       "stocks": [
         "HDFC",
         "ICICI",
         "SBI"
       ],
-      "pct": "-1.43%",
-      "name": "NIFTY BANK",
-      "isUp": false,
-      "val": "63,164.70",
-      "change": "-917.05"
+      "isUp": false
     },
     {
-      "stocks": [
-        "Tata Motors",
-        "M&M",
-        "Maruti"
-      ],
+      "change": "-376.00",
       "isUp": false,
       "pct": "-1.30%",
       "val": "28,530.65",
       "name": "NIFTY AUTO",
-      "change": "-376.00"
+      "stocks": [
+        "Tata Motors",
+        "M&M",
+        "Maruti"
+      ]
     },
     {
       "isUp": true,
-      "pct": "+0.17%",
+      "val": "11,660.00",
       "stocks": [
         "Tata Steel",
         "JSW",
         "Hindalco"
       ],
-      "name": "NIFTY METAL",
       "change": "+19.90",
-      "val": "11,660.00"
+      "pct": "+0.17%",
+      "name": "NIFTY METAL"
     },
     {
       "pct": "-0.74%",
+      "name": "NIFTY REALTY",
+      "change": "-7.10",
       "isUp": false,
       "stocks": [
         "DLF",
         "Godrej Prop",
         "Macrotech"
       ],
-      "name": "NIFTY REALTY",
-      "change": "-7.10",
       "val": "947.20"
     }
   ],
@@ -88,7 +88,7 @@
     "fiiIsBuy": false,
     "diiNet": "+2,211.20",
     "diiIsBuy": true,
-    "updatedAt": "2026-12-26T10:32:19.407Z"
+    "updatedAt": "2026-12-26T17:37:34.855Z"
   },
   "fiiDiiTable": {
     "days": [
